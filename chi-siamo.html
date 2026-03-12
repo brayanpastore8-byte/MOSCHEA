@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Siamo - Moschea di Settimo Torinese</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Moschea Settimo</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="chi-siamo.html" data-i18n="nav_about">Chi Siamo</a></li>
+                <li><a href="dove-siamo.html" data-i18n="nav_location">Dove Siamo</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="setLanguage('it')">IT</button>
+            <button class="lang-btn" onclick="setLanguage('ar')">AR</button>
+            <button class="lang-btn" onclick="setLanguage('fr')">FR</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <div class="info-content">
+                <h2 data-i18n="about_title">La Nostra Comunità</h2>
+                <div style="display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 2rem;">
+                    <p data-i18n="about_p1">Siamo una comunità piccola dove le persone musulmane di Settimo Torinese si
+                        riuniscono per pregare insieme o mangiare insieme.</p>
+
+                    <div data-i18n="about_quote"
+                        style="background: linear-gradient(45deg, var(--primary-green-light), var(--gold)); height: 200px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-family: var(--font-accent); font-size: 1.5rem; opacity: 0.6;">
+                        Uniti nella Fede e nella Fratellanza
+                    </div>
+
+                    <p data-i18n="about_p2">La nostra moschea non è solo un luogo di culto, ma un punto di riferimento
+                        per chi cerca conforto, guida e amicizia.</p>
+                    <p>Ogni persona è la benvenuta a unirsi a noi, contribuendo a rendere la nostra comunità sempre più
+                        forte e accogliente.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: var(--text-gray); font-size: 0.8rem;">
+        <span data-i18n="copyright">&copy; 2026 Moschea di Settimo Torinese. Tutti i diritti riservati.</span>
+        <div class="credit">Creato da: Rayane Lkens</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

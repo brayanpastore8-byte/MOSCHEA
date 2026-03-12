@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moschea di Settimo Torinese</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Sito ufficiale della Moschea di Settimo Torinese. Orari delle preghiere aggiornati e informazioni sulla comunità.">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Moschea Settimo</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="chi-siamo.html" data-i18n="nav_about">Chi Siamo</a></li>
+                <li><a href="dove-siamo.html" data-i18n="nav_location">Dove Siamo</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="setLanguage('it')">IT</button>
+            <button class="lang-btn" onclick="setLanguage('ar')">AR</button>
+            <button class="lang-btn" onclick="setLanguage('fr')">FR</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1 id="main-title" data-i18n="title">Moschea di Settimo Torinese</h1>
+
+            <div class="countdown-container" id="countdown-timer">
+                --:--:-- alla prossima preghiera
+            </div>
+
+            <p class="date-display" id="date-today">Caricamento data...</p>
+
+            <div class="prayer-grid" id="prayer-container">
+                <!-- Prayer cards will be injected by JS -->
+            </div>
+
+            <div style="margin-top: 4rem; text-align: center;">
+                <p style="color: var(--text-gray); max-width: 600px; margin: 0 auto;">Benvenuti nel portale ufficiale
+                    della Moschea di Settimo Torinese. Qui troverete gli orari delle preghiere sempre aggiornati secondo
+                    il calcolo Umm Al-Qura.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: var(--text-gray); font-size: 0.8rem;">
+        <span data-i18n="copyright">&copy; 2026 Moschea di Settimo Torinese. Tutti i diritti riservati.</span>
+        <div class="credit">Creato da: Rayane Lkens</div>
+    </footer>
+
+    <button class="audio-toggle" id="adhan-toggle" title="Attiva/Disattiva Adhan">
+        🔊
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

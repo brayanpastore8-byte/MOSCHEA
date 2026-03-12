@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dove Siamo - Moschea di Settimo Torinese</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Moschea Settimo</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="chi-siamo.html" data-i18n="nav_about">Chi Siamo</a></li>
+                <li><a href="dove-siamo.html" data-i18n="nav_location">Dove Siamo</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="setLanguage('it')">IT</button>
+            <button class="lang-btn" onclick="setLanguage('ar')">AR</button>
+            <button class="lang-btn" onclick="setLanguage('fr')">FR</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <div class="info-content">
+                <h2 data-i18n="location_title">Dove Trovarci</h2>
+                <p data-i18n="location_subtitle">La nostra sede si trova nel cuore di Settimo Torinese, facilmente
+                    raggiungibile e aperta a tutti.</p>
+                <div
+                    style="margin: 2rem 0; padding: 1.5rem; background: rgba(255,255,255,0.05); border-left: 4px solid var(--gold); border-radius: 10px;">
+                    <p style="font-size: 1.2rem; color: var(--gold);"><strong
+                            data-i18n="address_label">Indirizzo:</strong></p>
+                    <p>VIA GIOVANNI CENA, SETTIMO TORINESE (TO)</p>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2813.593678385311!2d7.7656!3d45.1438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478870199f7d3a0b%3A0x6b4c10c1c6c1c1c1!2sVia%20Giovanni%20Cena%2C%2010036%20Settimo%20Torinese%20TO!5e0!3m2!1sit!2sit!4v1700000000000!5m2!1sit!2sit"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div style="margin-top: 2rem; text-align: center;">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Via+Giovanni+Cena+Settimo+Torinese"
+                        target="_blank"
+                        style="display: inline-block; padding: 1rem 2rem; background: var(--gold); color: var(--primary-green); text-decoration: none; border-radius: 50px; font-weight: 700; transition: transform 0.3s ease;">
+                        Apri in Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: var(--text-gray); font-size: 0.8rem;">
+        <span data-i18n="copyright">&copy; 2026 Moschea di Settimo Torinese. Tutti i diritti riservati.</span>
+        <div class="credit">Creato da: Rayane Lkens</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
